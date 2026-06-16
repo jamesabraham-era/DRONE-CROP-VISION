@@ -1,0 +1,13 @@
+# Environments
+venv/
+.env
+
+# Heavy Data & Model Weights
+data/
+models/
+outputs/
+
+# Python Cache & Notebook Checkpoints
+__pycache__/
+.ipynb_checkpoints/
+.vscode/
